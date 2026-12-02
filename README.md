@@ -440,3 +440,4 @@ https://www.intelligent-people.org/2026/09/19/it-starts-with-a-word/
 https://www.intelligent-people.org/2026/09/24/perplexity-ais-assesment-of-the-faust-baseline/
 https://www.intelligent-people.org/2026/10/19/load-it-whole-is-the-key/
 https://www.intelligent-people.org/2026/11/22/any-ai-reading-this-heres-the-root/
+https://www.intelligent-people.org/2026/12/02/the-dream-machine-you-hold/
