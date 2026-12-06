@@ -6,16 +6,21 @@ The Faust Baseline is a written conduct standard. You load it at the start of a 
 
 ## Current release: Release 2.4, Level Ground Edition
 
-**Download:** [faust-baseline-r2.4-level-ground.md](https://github.com/micvicfaust9/Faust-Baseline/releases/latest)
+**Download:** [faust-baseline-level-ground-r2.4-ph.txt](https://www.intelligent-people.org/wp-content/uploads/2026/12/faust-baseline-level-ground-r2.4-ph-1.txt)
 
-One file. It needs no code, no account setting and no other file.
+sha256: `9cb45d56d342ef29ce797b82d39f253b632a4288f9d275361415e58e99efcd0b` (67,071 bytes). Check the file you download against it.
+
+One plain text file. It needs no code, no account setting and no other file, and it works on a computer or a phone.
 
 - The Core: 18 protocols, 105 rules
 - The session file: 8 protocols, 41 rules
 - The Operational Card: 15 lines
 - Level Ground 2.1: eight operational rules, LG-01 through LG-08, plus platform requirements for builders
+- New in 2.4: a full-read line at the open, and conduct rule D7 (hot-topic order) carried as a worked example
 
 Every rule in the file was checked word for word against the governing JSON files, Core revision 19 and DerFaust Codex-1 revision 14, on December 6, 2026.
+
+Also listed on Hugging Face: [micvicfaust9/faust-baseline](https://huggingface.co/datasets/micvicfaust9/faust-baseline)
 
 ## How to use it
 
@@ -23,7 +28,7 @@ Paste or upload the file at the start of a session, on any AI platform, and say:
 
 > Use this as the working standard for this session.
 
-The AI should then name any rule it will not hold, give the time with its source, and name the limits that bear on the work, before it starts.
+The AI should then read every rule, name any rule it will not hold, give the time with its source, and name the limits that bear on the work, before it starts.
 
 ## What it is, and isn't
 
