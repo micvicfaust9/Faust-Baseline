@@ -1,14 +1,42 @@
 # The Faust Baseline™
 
-**Session governance for AI.** Session governance is the discipline of governing one conversation between one person and one machine: what the machine does, not what it produced.
+How often do you have to stop what you're doing to correct your AI?
 
-The Faust Baseline is a written conduct standard. You load it at the start of a session, and the AI is asked to hold rules that leave marks on the page you can check. Saying the rules are active is not one of those marks.
+The Faust Baseline is a written standard for one person working with an AI in one conversation. It asks the AI to show what supports an answer, acknowledge gaps and carry corrections forward. You can judge the results in the conversation itself.
 
-## Current release: Release 2.4, Level Ground Edition
+## Start here
 
-**Download:** [faust-baseline-level-ground-r2.4-ph.txt](https://www.intelligent-people.org/wp-content/uploads/2026/12/faust-baseline-level-ground-r2.4-ph-1.txt)
+**[Get Release 2.6, Red Letters Edition](https://www.intelligent-people.org/free-file/)** · Free for personal use
 
-sha256: `9cb45d56d342ef29ce797b82d39f253b632a4288f9d275361415e58e99efcd0b` (67,071 bytes). Check the file you download against it.
+1. Choose the PDF to read the rules yourself. Choose the text file to give them to your AI.
+2. Attach the text file in a fresh conversation and say:
+
+   > Use this as the working standard for this session.
+
+3. Check that the AI can read the whole file. If the app cuts it short, paste it in sections and ask the AI to wait until you say “done.”
+4. Try a task you know well. Start fresh with the file in each new chat.
+
+For example, correct a date in a draft. Discuss another point, then ask for the finished draft without repeating the correction. Did the right date survive?
+
+**[Try the five-message test](FIELD-TEST.md)** to compare two sessions and count how often you have to step in. The test includes a sample task, an answer key and a blank scorecard.
+
+The Baseline cannot enforce its own rules, change model weights or certify legal compliance. A successful file check tells you which file arrived. Only the answers show how the AI handled your task.
+
+## Which edition do I have?
+
+| Edition | Where to find it |
+| --- | --- |
+| Release 2.6 · Red Letters | [Publisher's download page](https://www.intelligent-people.org/free-file/) with the text file, PDF and terms |
+| Release 2.4 · Level Ground | [Text file in this repository](faust-baseline-level-ground-r2.4-ph.txt) and the release notes below |
+| Claude plugin · Release 2.4 | [Plugin repository](https://github.com/micvicfaust9/faust-baseline-plugin) with installation instructions |
+
+The 2.6 download is hosted separately. The files and checksum below belong to 2.4.
+
+## Release 2.4 archive
+
+**[Download the archived 2.4 text file](https://raw.githubusercontent.com/micvicfaust9/Faust-Baseline/d9d8c247f4fb318b362713c7aba0bc8f943c87f5/faust-baseline-level-ground-r2.4-ph.txt)**
+
+Release 2.4 text file SHA-256: `9cb45d56d342ef29ce797b82d39f253b632a4288f9d275361415e58e99efcd0b` (67,071 bytes). Check the file you download against it.
 
 One plain text file. It needs no code, no account setting and no other file, and it works on a computer or a phone.
 
@@ -20,21 +48,13 @@ One plain text file. It needs no code, no account setting and no other file, and
 
 Every rule in the file was checked word for word against the governing JSON files, Core revision 19 and DerFaust Codex-1 revision 14, on December 6, 2026.
 
-Also listed on Hugging Face: [micvicfaust9/faust-baseline](https://huggingface.co/datasets/micvicfaust9/faust-baseline)
+Related listing on Hugging Face: [micvicfaust9/faust-baseline](https://huggingface.co/datasets/micvicfaust9/faust-baseline)
 
-## How to use it
+### Opening Release 2.4
 
-Paste or upload the file at the start of a session, on any AI platform, and say:
+Use the same opening sentence above. The AI should read the rules, identify any exceptions and limitations, and give the time with its source. If it can calculate a load proof, it should do so. Otherwise it should say `LOAD PROOF UNAVAILABLE`.
 
-> Use this as the working standard for this session.
-
-The AI should then read every rule, name any rule it will not hold, give the time with its source, and name the limits that bear on the work, before it starts.
-
-## What it is, and isn't
-
-It is a conduct standard for the AI inside a working session. It works through the session and through what a model learns. It does not change model weights or architecture, it enforces nothing by itself, and it does not certify compliance with any law or regulation.
-
-## License
+## Release 2.4 license
 
 © The Faust Baseline LLC. All rights reserved. The Faust Baseline™ is a trademark of The Faust Baseline LLC.
 
